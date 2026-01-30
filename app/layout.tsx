@@ -1,17 +1,12 @@
 import type { Metadata } from "next";
-import localFont from "next/font/local";
+
 import "./globals.css";
 
-const geistSans = localFont({
-  src: "./fonts/GeistVF.woff",
-  variable: "--font-geist-sans",
-  weight: "100 900",
-});
-const geistMono = localFont({
-  src: "./fonts/GeistMonoVF.woff",
-  variable: "--font-geist-mono",
-  weight: "100 900",
-});
+// import Navbar from "./components/navbar/Navbar";
+// import Footer from "./components/global/footer";
+
+
+
 
 export const metadata: Metadata = {
   title: "Create Next App",
@@ -26,9 +21,18 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+  // className="scroll-box"
       >
+          {/* <section className="bg-[#141414] relative overflow-hidden md:overflow-visible    scroll-box "> */}
+        {/* <Navbar/> */}
+
+          {/* <Container className="py-10 "> */}
+          {/* <div className="pt-[82px] scroll-box"> */}
         {children}
+        {/* </div> */}
+        {/* </Container> */}
+{/* <Footer /> */}
+        {/* </section> */}
       </body>
     </html>
   );

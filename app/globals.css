@@ -2,26 +2,380 @@
 @tailwind components;
 @tailwind utilities;
 
+
+
+html,
+body,
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  height: 100%;
+  /* background:#141414; */
+/* } */
+
+/* @font-face {
+  font-family: "Host Grotesk";
+  src: url("fonts/hostgrotesk-regular.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@font-face {
+  font-family: "Host Grotesk";
+  src: url("fonts/hostgrotesk-bold.woff") format("woff");
+  font-weight: bold;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Host Grotesk";
+  src: url("fonts/hostgrotesk-extrabold.woff") format("woff");
+  font-weight: 800;  /* Extra bold weight */
+  /* font-style: normal;
+} */
+
+/*
+/* @font-face {
+  font-family: "Host Grotesk";
+  src: url("fonts/hostgrotesk-medium.woff") format("woff");
+  font-weight: 500;  /* Medium weight */
+  /* font-style: normal;
+} */
+
+/* @keyframes carousel-move {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-100%);
   }
 }
+
+.box::before {
+  filter: blur(80px);
+  content: "";
+  pointer-events: none;
+  inset: 0;
+  z-index: -99;
+  width: ;
+  height: ;
+
+  /* background-image:url("src/images/472b442e2c594717a667b7ddb865fa3e0c424cc7-2461x1718.webp"); */
+  /* background-color:"#4D4D4D";#FFB800 */
+  background: radial-gradient(
+    circle farthest-side at var(--x, 100px) var(--y, 100px),
+    #8952fd 60%,
+    transparent 100%
+  );
+  opacity: 0.3;
+  transition: opacity 0.7s;
+  position: absolute;
+  /* top: 40px;
+        left: 30px;
+        right: 20; */
+  top: 40px;
+  left: 0px;
+
+  right: 100px;
+  bottom: 0;
+  /* height:687px; */
+  /* width:621.68px; */
+}
+.box {
+  border: 1px solid #bdbdf41a;
+  border-radius: 32px;
+  /* overflow: hidden; Apply overflow property to the card */
+  position: relative;
+}
+
+.boxx {
+  border: 1px solid #bdbdf41a;
+  border-radius: 10px;
+  /* overflow: hidden; Apply overflow property to the card */
+  position: relative;
+}
+
+.box{
+  box-shadow: 20px 20px 20px rgba(0, 0, 0, 0.5)
+}
+.boxx{
+  box-shadow: 20px 20px 20px rgba(0, 0, 0, 0.5)
+}
+.box::before,
+.box::after {
+  content: "";
+  filter: blur(80px);
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  right: -2px;
+  bottom: -2px;
+  z-index: -1;
+}
+
+.animate-carousel-move {
+  animation: carousel-move var(--duration) linear infinite;
+}
+
 
 body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+   font-family: "Host Grotesk";
+ }
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222.2 84% 4.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 84% 4.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 84% 4.9%;
+    --primary: 222.2 47.4% 11.2%;
+    --primary-foreground: 210 40% 98%;
+    --secondary: 210 40% 96.1%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+    --accent: 210 40% 96.1%;
+    --accent-foreground: 222.2 47.4% 11.2%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 222.2 84% 4.9%;
+    --chart-1: 12 76% 61%;
+    --chart-2: 173 58% 39%;
+    --chart-3: 197 37% 24%;
+    --chart-4: 43 74% 66%;
+    --chart-5: 27 87% 67%;
+    --radius: 0.5rem;
+  }
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+    --primary: 210 40% 98%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 212.7 26.8% 83.9%;
+    --chart-1: 220 70% 50%;
+    --chart-2: 160 60% 45%;
+    --chart-3: 30 80% 55%;
+    --chart-4: 280 65% 60%;
+    --chart-5: 340 75% 55%;
+  }
 }
 
-@layer utilities {
-  .text-balance {
-    text-wrap: balance;
+@layer base {
+  * {
+    @apply border-border;
   }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+
+.marquee {
+  max-width: 1800px;
+  overflow: hidden;
+  --speed: 45s;
+  --single-slide-speed: calc(var(--speed) / var(--numItems));
+  --item-width: 40px;
+  --item-gap: 150px;
+  --item-width-plus-gap: calc(var(--item-width) + var(--item-gap));
+  --track-width: calc(var(--item-width-plus-gap) * calc(var(--numItems) - 1));
+}
+
+.marquee-item span {
+  font-size: 1rem;
+  font-weight: 600;
+
+  color:#F0CC1D8A;
+  text-align: center;
+}
+.marquee-item p {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #8C8C8C;
+  ;
+  ;
+  text-align: center;
+}
+
+.marquee-track {
+  container-type: inline-size;
+  display: grid;
+  grid-template-columns: var(--track-width) [track] 0px [resting];
+  width: max-content;
+}
+
+.marquee-item {
+  grid-area: resting;
+  animation: marquee-move var(--speed) linear infinite
+    var(--direction, forwards);
+  animation-delay: calc(var(--single-slide-speed) * var(--item-position) * -1);
+
+  width: var(--item-width);
+  aspect-ratio: 1/1.2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  color: #fff;
+}
+
+
+@keyframes marquee-move {
+  to {
+    transform: translateX(calc(-100cqw - 100%));
+  }
+}
+
+.fadeout-horizontal {
+  mask-image: linear-gradient(
+    to right,
+    transparent,
+    black 5rem,
+    black calc(100% - 5rem),
+    transparent
+  );
+}
+
+.wrapper > div {
+  padding: 10px 0;
+}
+
+.custom-gradient {
+  background: linear-gradient(360deg, #141414 0%, rgba(20, 20, 20, 0) 60%);
+  z-index:50px
+}
+
+
+/* تنسيق شريط التمرير */
+.custom-scrollbar {
+  scrollbar-width: thin; /* دعم لمتصفح Firefox */
+  scrollbar-color: #555 #272727; /* لون شريط التمرير والمسار */
+}
+
+/* Chrome, Edge و Safari */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 8px; /* عرض شريط التمرير */
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #272727; /* لون المسار */
+  border-radius: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background-color: #555; /* لون شريط التمرير */
+  border-radius: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background-color: #888; /* لون عند التمرير */
+}
+.ipad-section {
+  display: grid;
+  height: 200vh;
+  align-items: start;
+  background-color: #000  ;
+}
+
+.svg-container {
+  grid-area: 1/1;
+  z-index: 90;
+  background-color: #141414;
+  mix-blend-mode: darken;
+  stroke: transparent;
+}
+
+@keyframes paint-line {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.svg-container path {
+  stroke-dasharray: 9300;
+  stroke-dashoffset: 0;
+  stroke: white; /* Change stroke color to white to make it visible on black background */
+}
+
+.video-container {
+  grid-area: 1/1;
+  height: 100dvh;
+  position: sticky;
+  top: 0;
+}
+
+.video-container video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.text-container {
+  grid-area: 1/1;
+  margin-top: 100dvh;
+  z-index:999;
+  color: white;
+  font-weight: 700;
+  font-size: 5vw;
+  text-align: center;
+}
+
+@keyframes fade-in {
+  50% {
+    opacity: 1;
+  }
+}
+
+.text-container > p {
+  margin-bottom: 20vh;
+}
+
+@supports (animation-timeline: view()) {
+  .text-container > p {
+    margin-bottom: 20vh;
+    opacity: 0;
+    animation: fade-in both linear;
+    animation-timeline: view();
+    animation-range: entry 10% cover 90%;
+  }
+
+  .svg-container path {
+    stroke-dashoffset: 9300;
+    animation: paint-line linear both;
+    animation-timeline: view();
+    animation-range: entry 25% entry 80%;
+  }
+}
+
+
+.scroll-box::-webkit-scrollbar {
+  width: 8px;
+  height: 4px;
+  background-color: #81859f;
+  width: 6px;
+}
+
+.scroll-box::-webkit-scrollbar-thumb {
+  background-color: #7D61F2;
+  border-radius: 6px;
+}
+
+.scroll-box::-webkit-scrollbar-track {
+  /* background-color: #81859F;  */
+  background-color:#333333;
 }
